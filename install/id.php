@@ -1,0 +1,3 @@
+<?php
+
+$moduleId = 'saray.loymax';
